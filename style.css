@@ -212,109 +212,258 @@ h2 {
 
 /* PATINADOR */
 
+/* =========================================
+   PATINADOR MEJORADO
+========================================= */
+
 .skater-scene {
-    width: 200px;
-    height: 180px;
+    width: 220px;
+    height: 190px;
     position: absolute;
     left: 7%;
     bottom: 20px;
     pointer-events: none;
-    animation: skateAcross 7s linear infinite;
+    animation: skateAcross 9s linear infinite;
 }
 
 @keyframes skateAcross {
     0% {
-        transform: translateX(-250px);
+        transform: translateX(-260px);
     }
 
     100% {
-        transform: translateX(calc(100vw + 250px));
+        transform: translateX(calc(100vw + 260px));
     }
 }
+
+/* PERSONA */
 
 .skater {
     position: relative;
-    width: 100px;
-    height: 120px;
+    width: 115px;
+    height: 135px;
     margin: auto;
-    animation: ollie 1.5s ease-in-out infinite;
+    animation: ollie 1.8s ease-in-out infinite;
 }
 
 @keyframes ollie {
+    0%, 100% {
+        transform: translateY(0) rotate(2deg);
+    }
+
     50% {
-        transform: translateY(-25px);
+        transform: translateY(-17px) rotate(-4deg);
     }
 }
 
+/* CABEZA */
+
 .skater-head {
     position: absolute;
-    top: 15px;
-    left: 30px;
-    width: 45px;
-    height: 45px;
-    background: #f4c0a9;
-    border-radius: 50%;
-    border: 3px solid #2b1019;
+    top: 17px;
+    left: 36px;
+    width: 43px;
+    height: 47px;
+    background: #d99c82;
+    border: 3px solid #241016;
+    border-radius: 45% 45% 48% 48%;
+    z-index: 3;
 }
+
+/* CABELLO */
+
+.skater-head::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: -3px;
+    width: 42px;
+    height: 19px;
+    background: #25151c;
+    border-radius: 60% 60% 25% 20%;
+}
+
+.skater-head::after {
+    content: "";
+    position: absolute;
+    top: 21px;
+    right: 7px;
+    width: 5px;
+    height: 5px;
+    background: #241016;
+    border-radius: 50%;
+    box-shadow: -17px 0 #241016;
+}
+
+/* GORRA */
 
 .skater-hat {
     position: absolute;
-    top: 8px;
-    left: 25px;
-    width: 55px;
+    top: 5px;
+    left: 29px;
+    width: 52px;
     height: 22px;
-    background: #21151d;
+    background: #241016;
+    border: 3px solid #10090d;
     border-radius: 50% 50% 15% 15%;
+    z-index: 4;
 }
+
+.skater-hat::after {
+    content: "";
+    position: absolute;
+    width: 29px;
+    height: 8px;
+    right: -19px;
+    bottom: -3px;
+    background: #241016;
+    border-radius: 0 80% 80% 0;
+}
+
+/* SUDADERA */
 
 .skater-body {
     position: absolute;
-    top: 58px;
+    top: 59px;
     left: 25px;
-    width: 55px;
-    height: 50px;
-    background: #e9789c;
-    border-radius: 15px;
+    width: 66px;
+    height: 55px;
+    background: linear-gradient(145deg, #f18eae, #b84e75);
+    border: 3px solid #28101b;
+    border-radius: 17px 17px 12px 12px;
+    z-index: 2;
 }
+
+.skater-body::before {
+    content: "";
+    position: absolute;
+    top: 5px;
+    left: 17px;
+    width: 25px;
+    height: 15px;
+    border-bottom: 2px solid #7c2949;
+    border-radius: 0 0 50% 50%;
+}
+
+.skater-body::after {
+    content: "";
+    position: absolute;
+    bottom: 8px;
+    left: 17px;
+    width: 27px;
+    height: 13px;
+    border: 2px solid #8e3456;
+    border-radius: 5px 5px 10px 10px;
+}
+
+/* BRAZO */
 
 .skater-arm {
     position: absolute;
-    top: 65px;
-    left: 5px;
-    width: 30px;
-    height: 12px;
-    background: #f4c0a9;
+    top: 67px;
+    left: 4px;
+    width: 43px;
+    height: 15px;
+    background: #d99c82;
+    border: 3px solid #241016;
     border-radius: 20px;
-    transform: rotate(-30deg);
+    transform: rotate(-35deg);
+    z-index: 1;
 }
+
+.skater-arm::after {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: -2px;
+    width: 19px;
+    height: 17px;
+    background: #e9789c;
+    border: 2px solid #241016;
+    border-radius: 12px;
+}
+
+/* PANTALONES Y PIERNAS */
 
 .skater-legs {
     position: absolute;
-    top: 100px;
+    top: 102px;
     left: 35px;
-    width: 12px;
-    height: 25px;
-    background: #25151c;
-    box-shadow: 22px 0 #25151c;
+    width: 43px;
+    height: 30px;
+    background: transparent;
+    z-index: 2;
 }
 
+.skater-legs::before {
+    content: "";
+    position: absolute;
+    left: 1px;
+    top: 0;
+    width: 15px;
+    height: 30px;
+    background: #29202c;
+    border: 2px solid #130b11;
+    border-radius: 4px 4px 8px 8px;
+    transform: rotate(18deg);
+}
+
+.skater-legs::after {
+    content: "";
+    position: absolute;
+    right: 1px;
+    top: 0;
+    width: 15px;
+    height: 30px;
+    background: #29202c;
+    border: 2px solid #130b11;
+    border-radius: 4px 4px 8px 8px;
+    transform: rotate(-20deg);
+}
+
+/* PATINETA */
+
 .skateboard {
-    width: 120px;
-    height: 13px;
+    width: 125px;
+    height: 15px;
     position: absolute;
     bottom: 10px;
-    left: 40px;
-    background: #25151c;
-    border: 2px solid var(--rosa);
+    left: 47px;
+    background: linear-gradient(90deg, #8d3155, #f18eae, #8d3155);
+    border: 3px solid #211019;
     border-radius: 20px;
+    box-shadow: 0 5px 8px #0005;
+    transform: rotate(-3deg);
 }
+
+.skateboard::before,
+.skateboard::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    width: 15px;
+    height: 5px;
+    background: #b7a0aa;
+    border-radius: 5px;
+}
+
+.skateboard::before {
+    left: 17px;
+}
+
+.skateboard::after {
+    right: 17px;
+}
+
+/* RUEDAS */
 
 .skateboard span {
     position: absolute;
-    bottom: -10px;
-    width: 13px;
-    height: 13px;
-    background: var(--rosa);
+    bottom: -16px;
+    width: 14px;
+    height: 14px;
+    background: #f7a8c0;
+    border: 3px solid #25151c;
     border-radius: 50%;
 }
 
@@ -324,71 +473,6 @@ h2 {
 
 .skateboard span:last-child {
     right: 15px;
-}
-
-/* SOBRE INTERACTIVO */
-
-.envelope-button {
-    display: block;
-    position: relative;
-    z-index: 20;
-
-    width: fit-content;
-    margin: 40px auto 0;
-
-    background: transparent;
-    border: none;
-    color: var(--rosa3);
-
-    text-decoration: none;
-    cursor: pointer;
-    pointer-events: auto;
-}
-
-.envelope {
-    width: 190px;
-    height: 125px;
-    margin: auto;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    background: #e8a6b5;
-    border: 4px solid #8d3b58;
-    border-radius: 8px;
-
-    box-shadow: 0 10px 25px #0005;
-
-    position: relative;
-    transition: .3s;
-}
-
-.envelope::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    background:
-        linear-gradient(145deg, transparent 49%, #b75b78 50%, transparent 51%),
-        linear-gradient(215deg, transparent 49%, #b75b78 50%, transparent 51%);
-}
-
-.envelope span {
-    position: relative;
-    z-index: 2;
-    font-size: 3rem;
-    color: #9c244d;
-}
-
-.envelope-button:hover .envelope {
-    transform: translateY(-10px) rotate(-3deg);
-}
-
-.envelope-button p {
-    margin-top: 20px;
-    font-family: 'Caveat', cursive;
-    font-size: 1.5rem;
 }
 
 /* CARTA */
