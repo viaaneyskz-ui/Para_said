@@ -6,151 +6,338 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Para Said ❤️</title>
+    <title>Para Said ♡</title>
 
     <!-- TIPOGRAFÍAS -->
-    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@300;400;600&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
 
-    <!-- ARCHIVO CSS -->
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ENCABEZADO -->
-    <header>
-        <h1>Para Said <span class="heart">❤️</span></h1>
+    <!-- DECORACIÓN -->
+    <div class="floating-decoration">♡</div>
+    <div class="floating-decoration">✧</div>
+    <div class="floating-decoration">♥</div>
 
-        <p>Nunca dejes lo que mas te gusta 🛹</p>
 
-        <button onclick="playMusic()">
-            🎵 TE LA DEDICO :)
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar">
+
+        <a href="#inicio" class="nav-link active">⌂ Inicio</a>
+
+        <a href="#historia" class="nav-link">♥ Nuestra historia</a>
+
+        <a href="#domo" class="nav-link">♥ Domo-kun</a>
+
+        <a href="#sorpresa" class="nav-link">♡ Sorpresa ♡</a>
+
+    </nav>
+
+
+    <!-- 1. INICIO -->
+    <section id="inicio" class="page-section home">
+
+        <div class="home-content">
+
+            <div class="home-decoration bow">🎀</div>
+
+            <h1>Para Said ♡</h1>
+
+            <p class="subtitle">
+                Tengo algo que<br>
+                quiero recordarte... ♡
+            </p>
+
+            <!-- PERSONA PATINANDO -->
+            <div class="skater-scene">
+
+                <div class="skater">
+
+                    <div class="skater-head"></div>
+
+                    <div class="skater-hat"></div>
+
+                    <div class="skater-body"></div>
+
+                    <div class="skater-arm"></div>
+
+                    <div class="skater-legs"></div>
+
+                </div>
+
+                <div class="skateboard">
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+
+            <!-- SOBRE -->
+            <button class="envelope-button" onclick="goToSection('historia')">
+
+                <div class="envelope">
+                    <span>♥</span>
+                </div>
+
+                <p>Haz click en el sobre ♡</p>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- 2. NUESTRA HISTORIA -->
+    <section id="historia" class="page-section history">
+
+        <div class="section-content">
+
+            <div class="letter-paper">
+
+                <div class="paper-clip">📎</div>
+
+                <h2>Mi carta para ti ♡</h2>
+
+                <div class="letter-text">
+
+                    <p>
+                        Said, te amo con todo mi corazón nene loco.
+                        Gracias por existir, por hacerme reír,
+                        por estar siempre, por tus locuras y por
+                        convertir lo cotidiano en algo especial.
+                    </p>
+
+                    <p>
+                        Contigo todo se siente más bonito,
+                        y no cambiaría nada de lo que somos. ♡
+                    </p>
+
+                    <p class="love-message">
+                        Te amo, mi chikitoooo ♡
+                    </p>
+
+                    <p class="signature">
+                        - ERES MI BEBE MI BEBITO FIU FIU ♡
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="history-photo">
+
+                <img src="said2.jpeg" alt="Nuestro recuerdo">
+
+                <p>Siempre juntos ♡</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 3. NUESTROS MOMENTOS -->
+    <section id="momentos" class="page-section memories">
+
+        <div class="section-content">
+
+            <h2>Nuestros momentos ♡</h2>
+
+            <div class="polaroid-gallery">
+
+                <div class="polaroid">
+                    <img src="WhatsApp Image 2026-12-30 at 4.48.25 PM (2).jpeg" alt="Nuestro recuerdo">
+                    <p>Mi persona ♡</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="WhatsApp Image 2026-12-30 at 4.48.25 PM (1).jpeg" alt="Nosotros">
+                    <p>Tú y yo ♡</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="WhatsApp Image 2026-12-30 at 4.48.25 PM (3).jpeg" alt="Said">
+                    <p>Mi nene loco ♡</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="said5.jpeg" alt="Un momento juntos">
+                    <p>Siempre ♡</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="WhatsApp Image 2026-12-30 at 4.48.25 PM.jpeg" alt="Una foto juntos">
+                    <p>Mi todo ♡</p>
+                </div>
+
+                <div class="polaroid">
+                    <img src="said2.jpeg" alt="Nuestro momento">
+                    <p>Te amo ♡</p>
+                </div>
+
+            </div>
+
+            <p class="memories-text">
+
+                Cada foto guarda un pedacito de lo que siento por ti,
+                momentos simples que contigo se vuelven inolvidables ♡
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- 4. DOMO-KUN -->
+    <section id="domo" class="page-section domo-section">
+
+        <div class="section-content">
+
+            <h2>mira el Domo-kun ♡</h2>
+
+            <div class="domo-stage">
+
+                <!-- DOMO PRINCIPAL -->
+                <div class="domo-skater">
+
+                    <div class="domo-body">
+
+                        <div class="domo-eyes">
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="domo-mouth">
+
+                            <div class="teeth top">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="teeth bottom">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                        </div>
+
+                        <div class="domo-arm left"></div>
+                        <div class="domo-arm right"></div>
+
+                    </div>
+
+                    <div class="domo-skateboard">
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </div>
+
+                <!-- DOMO PEQUEÑO -->
+                <div class="little-domo">
+
+                    <div class="little-eyes">
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="little-mouth"></div>
+
+                </div>
+
+            </div>
+
+            <div class="speech-bubble">
+                ¿te gusta?<br>
+                JAJAJA ♡
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. SORPRESA -->
+    <section id="sorpresa" class="page-section surprise">
+
+        <div class="section-content">
+
+            <h2>Tengo algo más que decirte... ♡</h2>
+
+            <div class="surprise-card">
+
+                <div class="surprise-domo">♥</div>
+
+                <p>
+                    Gracias por ser mi persona favorita,
+                    por quedarte, por amarme,
+                    por hacerme feliz.
+                </p>
+
+                <p>
+                    Te amo demasiado, Said. ♡
+                </p>
+
+            </div>
+
+            <button class="love-button" onclick="showLove()">
+                Te amo ♡
+            </button>
+
+            <p id="love-response" class="love-response"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- 6. FINAL -->
+    <section id="final" class="page-section final-section">
+
+        <div class="moon">🌕</div>
+
+        <div class="final-message">
+
+            <h2>Gracias por estar aquí,</h2>
+
+            <h2>por ser tú.</h2>
+
+            <h1>Te amo. ♡</h1>
+
+        </div>
+
+        <div class="final-domo">♥</div>
+
+        <footer>
+            Hecho con amor solo para ti nena loCAAA ♡
+        </footer>
+
+    </section>
+
+
+    <!-- REPRODUCTOR DE MÚSICA -->
+    <div class="music-player">
+
+        <button onclick="toggleMusic()" id="music-button">
+            ▶
         </button>
-    </header>
 
+        <span>Nuestra canción ♡</span>
 
-    <!-- SKATER -->
-    <div class="skate-container">
-
-        <div class="skater">
-            <div class="head"></div>
-            <div class="body"></div>
-
-            <div class="board">
-                <div class="wheel left"></div>
-                <div class="wheel right"></div>
-            </div>
-        </div>
+        <span>♫</span>
 
     </div>
 
-
-    <!-- MENSAJE -->
-    <div class="card">
-
-        <p>
-            ESTAR CONTIGO ES TAN ESPECIAL PARA MI PORQUE ME HACES SENTIR TAN BIEN 
-            Y CONTIGO HAY ALMA, NO HAY ESTRES SOLO PURO MUA MUA MUA Y RISITAS CONTIGO 
-
-        </p>
-
-    </div>
-
-
-    <!-- GALERÍA DE FOTOGRAFÍAS -->
-    <div class="card">
-
-        <h2 style="text-align:center;">
-            Nuestros momentos 🤍
-        </h2>
-
-        <div class="gallery">
-
-            <img src="WhatsApp Image 2026-12-30 at 4.48.25 PM (2).jpeg" alt="Foto con Said">
-
-            <img src="said2.jpeg" alt="Nene loco">
-
-            <img src="WhatsApp Image 2026-12-30 at 4.48.25 PM (1).jpeg" alt="Nuestro momento">
-
-            <img src="WhatsApp Image 2026-12-30 at 4.48.25 PM (3).jpeg" alt="Nuestro recuerdo">
-
-            <img src="said5.jpeg" alt="Said">
-
-            <img src="WhatsApp Image 2026-12-30 at 4.48.25 PM.jpeg" alt="Nosotros">
-
-        </div>
-
-        <p style="text-align:center; margin-top:20px;">
-
-            Cada foto guarda un pedacito de lo que siento por ti,
-            momentos simples que contigo se vuelven inolvidables ❤️
-
-        </p>
-
-    </div>
-
-
-    <!-- DOMO-KUN PATINANDO -->
-    <div class="card" style="text-align:center;">
-
-        <h2> Domo-kun </h2>
-
-        <div class="domo-skater-original">
-
-            <div class="domo-original">
-
-                <div class="domo-eyes">
-                    <span></span>
-                    <span></span>
-                </div>
-
-                <div class="domo-mouth">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-
-            </div>
-
-            <div class="skate-domo">
-
-                <div class="skate-wheel left"></div>
-                <div class="skate-wheel right"></div>
-
-            </div>
-
-        </div>
-
-        <p style="margin-top:20px;">
-            ❤️
-        </p>
-
-    </div>
-
-
-    <!-- DOMO ADICIONAL -->
-    <div class="domo">
-
-        <div class="eye left"></div>
-        <div class="eye right"></div>
-
-        <div class="mouth">❤</div>
-
-    </div>
-
-
-    <!-- PIE DE PÁGINA -->
-    <footer>
-
-        ES PARA QUE PODAMOS RECORDAR NUESTROS MOMENTOS✨
-
-    </footer>
-
-
-    <!-- MÚSICA -->
     <audio id="music" loop>
         <source src="HOME.mp3" type="audio/mpeg">
     </audio>
@@ -159,19 +346,57 @@
     <!-- JAVASCRIPT -->
     <script>
 
-        function playMusic() {
-            document.getElementById("music").play();
+        // CAMBIAR DE SECCIÓN
+        function goToSection(section) {
+
+            document.getElementById(section).scrollIntoView({
+                behavior: "smooth"
+            });
+
         }
 
-        // GENERADOR DE CORAZONES
+
+        // BOTÓN DE MÚSICA
+        const music = document.getElementById("music");
+
+        function toggleMusic() {
+
+            const button = document.getElementById("music-button");
+
+            if (music.paused) {
+
+                music.play();
+                button.textContent = "Ⅱ";
+
+            } else {
+
+                music.pause();
+                button.textContent = "▶";
+
+            }
+
+        }
+
+
+        // SORPRESA
+        function showLove() {
+
+            const response = document.getElementById("love-response");
+
+            response.innerHTML = "¡TE AMO MÁS TANTO SAID JUAREZ DE LA CRUZ ♡ ❤️";
+
+        }
+
+
+        // CORAZONES FLOTANTES
         setInterval(() => {
 
             const heart = document.createElement("div");
 
             heart.className = "heart-float";
-          heart.innerHTML = "❤";  
-          heart.innerHTML = "said";  
- heart.style.left = Math.random() * 100 + "vw";
+            heart.innerHTML = "❤️
+                SAID";
+
             heart.style.left = Math.random() * 100 + "vw";
 
             document.body.appendChild(heart);
@@ -180,10 +405,45 @@
                 heart.remove();
             }, 4000);
 
-        }, 500);
+        }, 700);
+
+
+        // ACTUALIZAR BOTÓN ACTIVO
+        const sections = document.querySelectorAll(".page-section");
+
+        const navLinks = document.querySelectorAll(".nav-link");
+
+        const observer = new IntersectionObserver((entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    navLinks.forEach(link => {
+                        link.classList.remove("active");
+                    });
+
+                    const activeLink = document.querySelector(
+                        '.nav-link[href="#' + entry.target.id + '"]'
+                    );
+
+                    if (activeLink) {
+                        activeLink.classList.add("active");
+                    }
+
+                }
+
+            });
+
+        }, {
+            threshold: 0.5
+        });
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
 
     </script>
 
 </body>
 </html>
-```
