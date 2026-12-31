@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -22,20 +21,18 @@
     <div class="floating-decoration">✧</div>
     <div class="floating-decoration">♥</div>
 
-
     <!-- NAVEGACIÓN -->
     <nav class="navbar">
 
         <a href="#inicio" class="nav-link active">⌂ Inicio</a>
 
-        <a href="#historia" class="nav-link">♥ cartita</a>
+        <a href="#cartita2" class="nav-link">♥ cartita</a>
 
         <a href="#domo" class="nav-link">♥ Domo-kun</a>
 
         <a href="#sorpresa" class="nav-link">♡ Sorpresa ♡</a>
 
     </nav>
-
 
     <!-- 1. INICIO -->
     <section id="inicio" class="page-section home">
@@ -57,13 +54,9 @@
                 <div class="skater">
 
                     <div class="skater-head"></div>
-
                     <div class="skater-hat"></div>
-
                     <div class="skater-body"></div>
-
                     <div class="skater-arm"></div>
-
                     <div class="skater-legs"></div>
 
                 </div>
@@ -76,20 +69,19 @@
             </div>
 
             <!-- SOBRE -->
-          <a href="#historia" class="envelope-button">
+            <a href="#cartita2" class="envelope-button">
 
-    <div class="envelope">
-        <span>♥</span>
-    </div>
+                <div class="envelope">
+                    <span>♥</span>
+                </div>
 
-    <p>Haz click en el sobre ♡</p>
+                <p>Haz click en el sobre ♡</p>
 
-</a>
+            </a>
 
         </div>
 
     </section>
-
 
     <!-- 2. NUESTRA HISTORIA -->
     <section id="cartita" class="page-section history">
@@ -140,7 +132,6 @@
 
     </section>
 
-
     <!-- 3. NUESTROS MOMENTOS -->
     <section id="momentos" class="page-section memories">
 
@@ -183,16 +174,13 @@
             </div>
 
             <p class="memories-text">
-
                 Cada foto guarda un pedacito de lo que siento por ti,
                 momentos simples que contigo se vuelven inolvidables ♡
-
             </p>
 
         </div>
 
     </section>
-
 
     <!-- 4. DOMO-KUN -->
     <section id="domo" class="page-section domo-section">
@@ -203,7 +191,6 @@
 
             <div class="domo-stage">
 
-                <!-- DOMO PRINCIPAL -->
                 <div class="domo-skater">
 
                     <div class="domo-body">
@@ -243,17 +230,16 @@
 
                 </div>
 
-      
+                <div class="speech-bubble">
+                    ¿te gusta?<br>
+                    JAJAJA ♡
+                </div>
 
-            <div class="speech-bubble">
-                ¿te gusta?<br>
-                JAJAJA ♡
             </div>
 
         </div>
 
     </section>
-
 
     <!-- 5. SORPRESA -->
     <section id="sorpresa" class="page-section surprise">
@@ -288,7 +274,6 @@
 
     </section>
 
-
     <!-- 6. FINAL -->
     <section id="final" class="page-section final-section">
 
@@ -297,9 +282,7 @@
         <div class="final-message">
 
             <h2>Gracias por estar aquí,</h2>
-
             <h2>por ser tú.</h2>
-
             <h1>Te amo. ♡</h1>
 
         </div>
@@ -312,7 +295,6 @@
 
     </section>
 
-
     <!-- REPRODUCTOR DE MÚSICA -->
     <div class="music-player">
 
@@ -321,15 +303,13 @@
         </button>
 
         <span>Nuestra canción ♡</span>
-
         <span>♫</span>
 
     </div>
 
-   <audio id="music" preload="auto" loop>
-    <source src="./HOME.mp3" type="audio/mpeg">
-</audio>
-
+    <audio id="music" preload="auto" loop>
+        <source src="./HOME.mp3" type="audio/mpeg">
+    </audio>
 
     <!-- JAVASCRIPT -->
     <script>
@@ -343,37 +323,43 @@
 
         }
 
-
         // BOTÓN DE MÚSICA
         const music = document.getElementById("music");
+        const musicButton = document.getElementById("music-button");
 
-      async function toggleMusic() {
+        async function toggleMusic() {
 
-    const music = document.getElementById("music");
-    const button = document.getElementById("music-button");
+            try {
 
-    try {
+                if (music.paused) {
 
-        if (music.paused) {
+                    await music.play();
+                    musicButton.textContent = "Ⅱ";
 
-            await music.play();
-            button.textContent = "Ⅱ";
+                } else {
 
-        } else {
+                    music.pause();
+                    musicButton.textContent = "▶";
 
-            music.pause();
-            button.textContent = "▶";
+                }
+
+            } catch (error) {
+
+                console.error("Error al reproducir la música:", error);
+                alert("No se pudo reproducir la canción. Revisa el archivo HOME.mp3.");
+
+            }
 
         }
 
-    } catch (error) {
+        // ACTUALIZAR BOTÓN SI LA CANCIÓN TERMINA O SE PAUSA
+        music.addEventListener("pause", () => {
+            musicButton.textContent = "▶";
+        });
 
-        console.error("Error al reproducir la música:", error);
-        alert("No se pudo reproducir la canción. Revisa el archivo HOME.mp3.");
-
-    }
-
-}
+        music.addEventListener("play", () => {
+            musicButton.textContent = "Ⅱ";
+        });
 
         // SORPRESA
         function showLove() {
@@ -384,15 +370,13 @@
 
         }
 
-
         // CORAZONES FLOTANTES
         setInterval(() => {
 
             const heart = document.createElement("div");
 
             heart.className = "heart-float";
-            heart.innerHTML = "❤️
-                SAID";
+            heart.innerHTML = "❤️ SAID";
 
             heart.style.left = Math.random() * 100 + "vw";
 
@@ -404,10 +388,8 @@
 
         }, 700);
 
-
         // ACTUALIZAR BOTÓN ACTIVO
         const sections = document.querySelectorAll(".page-section");
-
         const navLinks = document.querySelectorAll(".nav-link");
 
         const observer = new IntersectionObserver((entries) => {
