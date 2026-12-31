@@ -1,8 +1,8 @@
 ```css
-/* ==========================================
+/* =========================================
    PARA SAID ♡
-   ROMANTIC KAWAII VINTAGE DESIGN
-========================================== */
+   ROMANTIC KAWAII VINTAGE
+========================================= */
 
 :root {
     --vino: #250511;
@@ -24,12 +24,13 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 body {
     background:
-        radial-gradient(circle at 20% 20%, #601b35 0%, transparent 35%),
-        radial-gradient(circle at 80% 80%, #501127 0%, transparent 35%),
+        radial-gradient(circle at 20% 20%, #601b35, transparent 35%),
+        radial-gradient(circle at 80% 80%, #501127, transparent 35%),
         linear-gradient(145deg, var(--vino), var(--vino2), var(--vino));
 
     color: var(--texto);
@@ -37,9 +38,12 @@ body {
     overflow-x: hidden;
 }
 
-/* ==========================================
-   DECORACIONES
-========================================== */
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* DECORACIONES */
 
 body::before {
     content: "";
@@ -49,9 +53,7 @@ body::before {
     opacity: .12;
     z-index: 0;
 
-    background-image:
-        radial-gradient(#ffb4cb 1px, transparent 1px);
-
+    background-image: radial-gradient(#ffb4cb 1px, transparent 1px);
     background-size: 25px 25px;
 }
 
@@ -72,13 +74,11 @@ body::before {
 .floating-decoration:nth-child(2) {
     top: 60%;
     right: 8%;
-    animation-delay: 1s;
 }
 
 .floating-decoration:nth-child(3) {
     bottom: 15%;
     left: 12%;
-    animation-delay: 2s;
 }
 
 @keyframes decorationFloat {
@@ -87,9 +87,7 @@ body::before {
     }
 }
 
-/* ==========================================
-   NAVEGACIÓN
-========================================== */
+/* NAVEGACIÓN */
 
 .navbar {
     position: fixed;
@@ -106,10 +104,9 @@ body::before {
 
     width: max-content;
     max-width: 95%;
-
     padding: 10px 15px;
 
-    background: rgba(35, 5, 17, .88);
+    background: rgba(35, 5, 17, .92);
     border: 1px solid #ff8eae88;
     border-radius: 40px;
 
@@ -120,13 +117,11 @@ body::before {
 .nav-link {
     text-decoration: none;
     color: var(--rosa3);
-
     font-size: .8rem;
     padding: 10px 15px;
 
     border: 1px solid #ff91b333;
     border-radius: 25px;
-
     transition: .3s;
 }
 
@@ -137,9 +132,7 @@ body::before {
     box-shadow: 0 0 15px #ff83ad66;
 }
 
-/* ==========================================
-   SECCIONES
-========================================== */
+/* SECCIONES */
 
 .page-section {
     min-height: 100vh;
@@ -175,9 +168,7 @@ h2 {
     margin-bottom: 35px;
 }
 
-/* ==========================================
-   1. INICIO
-========================================== */
+/* INICIO */
 
 .home {
     text-align: center;
@@ -190,6 +181,7 @@ h2 {
 .home-content {
     width: 100%;
     position: relative;
+    z-index: 5;
 }
 
 .home h1 {
@@ -209,7 +201,6 @@ h2 {
     position: absolute;
     right: 12%;
     top: -30px;
-    transform: rotate(15deg);
     animation: bowMove 3s ease-in-out infinite;
 }
 
@@ -219,9 +210,7 @@ h2 {
     }
 }
 
-/* ==========================================
-   PERSONA PATINANDO
-========================================== */
+/* PATINADOR */
 
 .skater-scene {
     width: 200px;
@@ -229,7 +218,7 @@ h2 {
     position: absolute;
     left: 7%;
     bottom: 20px;
-
+    pointer-events: none;
     animation: skateAcross 7s linear infinite;
 }
 
@@ -248,7 +237,6 @@ h2 {
     width: 100px;
     height: 120px;
     margin: auto;
-
     animation: ollie 1.5s ease-in-out infinite;
 }
 
@@ -262,10 +250,8 @@ h2 {
     position: absolute;
     top: 15px;
     left: 30px;
-
     width: 45px;
     height: 45px;
-
     background: #f4c0a9;
     border-radius: 50%;
     border: 3px solid #2b1019;
@@ -275,10 +261,8 @@ h2 {
     position: absolute;
     top: 8px;
     left: 25px;
-
     width: 55px;
     height: 22px;
-
     background: #21151d;
     border-radius: 50% 50% 15% 15%;
 }
@@ -287,10 +271,8 @@ h2 {
     position: absolute;
     top: 58px;
     left: 25px;
-
     width: 55px;
     height: 50px;
-
     background: #e9789c;
     border-radius: 15px;
 }
@@ -299,10 +281,8 @@ h2 {
     position: absolute;
     top: 65px;
     left: 5px;
-
     width: 30px;
     height: 12px;
-
     background: #f4c0a9;
     border-radius: 20px;
     transform: rotate(-30deg);
@@ -312,10 +292,8 @@ h2 {
     position: absolute;
     top: 100px;
     left: 35px;
-
     width: 12px;
     height: 25px;
-
     background: #25151c;
     box-shadow: 22px 0 #25151c;
 }
@@ -323,11 +301,9 @@ h2 {
 .skateboard {
     width: 120px;
     height: 13px;
-
     position: absolute;
     bottom: 10px;
     left: 40px;
-
     background: #25151c;
     border: 2px solid var(--rosa);
     border-radius: 20px;
@@ -336,10 +312,8 @@ h2 {
 .skateboard span {
     position: absolute;
     bottom: -10px;
-
     width: 13px;
     height: 13px;
-
     background: var(--rosa);
     border-radius: 50%;
 }
@@ -352,25 +326,28 @@ h2 {
     right: 15px;
 }
 
-/* ==========================================
-   SOBRE
-========================================== */
+/* SOBRE INTERACTIVO */
 
 .envelope-button {
     display: block;
+    position: relative;
+    z-index: 20;
+
+    width: fit-content;
     margin: 40px auto 0;
 
     background: transparent;
     border: none;
     color: var(--rosa3);
 
+    text-decoration: none;
     cursor: pointer;
+    pointer-events: auto;
 }
 
 .envelope {
     width: 190px;
     height: 125px;
-
     margin: auto;
 
     display: flex;
@@ -379,7 +356,6 @@ h2 {
 
     background: #e8a6b5;
     border: 4px solid #8d3b58;
-
     border-radius: 8px;
 
     box-shadow: 0 10px 25px #0005;
@@ -415,9 +391,7 @@ h2 {
     font-size: 1.5rem;
 }
 
-/* ==========================================
-   2. CARTA
-========================================== */
+/* CARTA */
 
 .history {
     background: linear-gradient(130deg, #310817, #4a1026);
@@ -435,23 +409,14 @@ h2 {
     width: min(600px, 100%);
     min-height: 430px;
 
-    background:
-        linear-gradient(135deg, #f9e0d8, #eec4bc);
-
+    background: linear-gradient(135deg, #f9e0d8, #eec4bc);
     color: #35141d;
 
     padding: 55px 45px;
     position: relative;
-
     transform: rotate(-2deg);
 
     box-shadow: 0 15px 35px #0006;
-
-    clip-path: polygon(
-        2% 1%, 98% 0%, 100% 5%,
-        98% 95%, 100% 99%,
-        2% 100%, 0% 96%, 1% 5%
-    );
 }
 
 .paper-clip {
@@ -464,7 +429,6 @@ h2 {
 .letter-paper h2 {
     color: #37131e;
     text-shadow: none;
-
     font-family: 'Caveat', cursive;
     font-size: 2.7rem;
 
@@ -484,23 +448,20 @@ h2 {
     margin-bottom: 12px;
 }
 
-.love-message {
+.love-message,
+.signature {
     font-weight: bold;
 }
 
 .signature {
     text-align: right;
-    font-weight: bold;
 }
 
 .history-photo {
     width: 230px;
     padding: 12px 12px 25px;
-
     background: #f6dcd7;
-
     transform: rotate(5deg);
-
     box-shadow: 0 12px 30px #0005;
 }
 
@@ -517,9 +478,7 @@ h2 {
     text-align: center;
 }
 
-/* ==========================================
-   3. FOTOGRAFÍAS POLAROID
-========================================== */
+/* GALERÍA */
 
 .memories {
     background:
@@ -529,9 +488,7 @@ h2 {
 
 .polaroid-gallery {
     display: grid;
-
     grid-template-columns: repeat(3, minmax(0, 190px));
-
     justify-content: center;
     gap: 25px;
 }
@@ -539,9 +496,7 @@ h2 {
 .polaroid {
     background: #f6e0d9;
     padding: 10px 10px 12px;
-
     box-shadow: 0 10px 25px #0006;
-
     transform: rotate(-3deg);
     transition: .4s;
 }
@@ -564,10 +519,8 @@ h2 {
 
 .polaroid p {
     color: #47152a;
-
     font-family: 'Caveat', cursive;
     font-size: 1.5rem;
-
     text-align: center;
     padding-top: 8px;
 }
@@ -575,18 +528,14 @@ h2 {
 .memories-text {
     max-width: 650px;
     margin: 35px auto 0;
-
     font-family: 'Caveat', cursive;
     font-size: 1.6rem;
     line-height: 1.4;
-
     text-align: center;
     color: var(--rosa3);
 }
 
-/* ==========================================
-   4. DOMO-KUN
-========================================== */
+/* DOMO-KUN */
 
 .domo-section {
     background: linear-gradient(145deg, #290511, #471025);
@@ -595,22 +544,17 @@ h2 {
 
 .domo-stage {
     position: relative;
-
     width: min(600px, 100%);
     height: 350px;
-
     margin: auto;
 }
 
 .domo-skater {
     width: 220px;
     position: absolute;
-
     left: 50%;
     top: 20px;
-
     transform: translateX(-50%);
-
     animation: domoJump 2.5s ease-in-out infinite;
 }
 
@@ -623,30 +567,23 @@ h2 {
 .domo-body {
     width: 175px;
     height: 175px;
-
     margin: auto;
-
     position: relative;
-
     background: #754021;
-
     border: 5px solid #241016;
     border-radius: 40px 40px 30px 30px;
-
     box-shadow: 0 8px 20px #0005;
 }
 
 .domo-eyes {
     display: flex;
     justify-content: space-between;
-
     padding: 35px 35px 0;
 }
 
 .domo-eyes span {
     width: 17px;
     height: 17px;
-
     background: #140b0d;
     border-radius: 50%;
 }
@@ -654,14 +591,11 @@ h2 {
 .domo-mouth {
     width: 115px;
     height: 75px;
-
     position: absolute;
     left: 25px;
     bottom: 25px;
-
     background: #a20d28;
     border: 3px solid #251017;
-
     overflow: hidden;
 }
 
@@ -669,14 +603,12 @@ h2 {
     position: absolute;
     display: flex;
     justify-content: space-around;
-
     width: 100%;
 }
 
 .teeth span {
     width: 0;
     height: 0;
-
     border-left: 9px solid transparent;
     border-right: 9px solid transparent;
 }
@@ -699,10 +631,8 @@ h2 {
 
 .domo-arm {
     position: absolute;
-
     width: 45px;
     height: 25px;
-
     background: #754021;
     border: 4px solid #241016;
     border-radius: 50%;
@@ -719,16 +649,11 @@ h2 {
     transform: rotate(-35deg);
 }
 
-/* PATINETA DOMO */
-
 .domo-skateboard {
     width: 190px;
     height: 15px;
-
     margin: 10px auto;
-
     position: relative;
-
     background: #1c111b;
     border: 3px solid var(--rosa);
     border-radius: 30px;
@@ -737,10 +662,8 @@ h2 {
 .domo-skateboard span {
     position: absolute;
     bottom: -17px;
-
     width: 18px;
     height: 18px;
-
     background: var(--rosa);
     border: 3px solid #2c1020;
     border-radius: 50%;
@@ -759,14 +682,11 @@ h2 {
 .little-domo {
     width: 105px;
     height: 105px;
-
     position: absolute;
     bottom: 5px;
     right: 2%;
-
     background: #754021;
     border: 4px solid #241016;
-
     border-radius: 25px;
     animation: littleJump 2s infinite;
 }
@@ -793,9 +713,7 @@ h2 {
 .little-mouth {
     width: 55px;
     height: 35px;
-
     background: #a20d28;
-
     margin: 12px auto;
     border: 3px solid #241016;
 }
@@ -804,22 +722,16 @@ h2 {
     position: absolute;
     right: 10%;
     top: 25%;
-
     padding: 18px 25px;
-
     background: #f4c4d1;
     color: #441326;
-
     border: 3px solid var(--rosa);
     border-radius: 50%;
-
     font-family: 'Caveat', cursive;
     font-size: 1.8rem;
 }
 
-/* ==========================================
-   5. SORPRESA
-========================================== */
+/* SORPRESA */
 
 .surprise {
     text-align: center;
@@ -829,7 +741,6 @@ h2 {
 .surprise-card {
     max-width: 550px;
     margin: 30px auto;
-
     padding: 45px 35px;
 
     background: #f4c7d2;
@@ -839,7 +750,6 @@ h2 {
     border-radius: 30px;
 
     box-shadow: 0 15px 30px #0005;
-
     transform: rotate(-2deg);
 }
 
@@ -856,10 +766,8 @@ h2 {
 
 .love-button {
     padding: 15px 35px;
-
     background: var(--rosa);
     color: var(--vino);
-
     border: 2px solid var(--rosa3);
     border-radius: 35px;
 
@@ -879,16 +787,12 @@ h2 {
 
 .love-response {
     margin-top: 25px;
-
     font-family: 'Pacifico', cursive;
     color: var(--rosa);
-
     font-size: 1.6rem;
 }
 
-/* ==========================================
-   6. FINAL
-========================================== */
+/* FINAL */
 
 .final-section {
     min-height: 100vh;
@@ -932,9 +836,7 @@ h2 {
     }
 }
 
-/* ==========================================
-   MÚSICA
-========================================== */
+/* REPRODUCTOR */
 
 .music-player {
     position: fixed;
@@ -959,31 +861,23 @@ h2 {
 .music-player button {
     width: 35px;
     height: 35px;
-
     border: none;
     border-radius: 50%;
-
     background: var(--rosa);
     color: var(--vino);
-
     cursor: pointer;
     font-weight: bold;
 }
 
-/* ==========================================
-   CORAZONES FLOTANTES
-========================================== */
+/* CORAZONES */
 
 .heart-float {
     position: fixed;
     bottom: 0;
-
     z-index: 999;
     pointer-events: none;
-
     color: var(--rosa);
     font-size: 22px;
-
     animation: floatUp 4s linear forwards;
 }
 
@@ -999,24 +893,18 @@ h2 {
     }
 }
 
-/* ==========================================
-   FOOTER
-========================================== */
+/* FOOTER */
 
 footer {
     width: 100%;
     margin-top: auto;
     padding: 30px 15px;
-
     color: var(--rosa3);
-
     font-family: 'Caveat', cursive;
     font-size: 1.3rem;
 }
 
-/* ==========================================
-   RESPONSIVE
-========================================== */
+/* CELULARES */
 
 @media (max-width: 700px) {
 
@@ -1131,6 +1019,17 @@ footer {
         transform: scale(.72);
         margin-bottom: -90px;
     }
+}
 
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
 }
 ```
