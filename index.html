@@ -28,7 +28,7 @@
 
         <a href="#inicio" class="nav-link active">⌂ Inicio</a>
 
-        <a href="#historia" class="nav-link">♥ Nuestra historia</a>
+        <a href="#historia" class="nav-link">♥ cartita</a>
 
         <a href="#domo" class="nav-link">♥ Domo-kun</a>
 
@@ -76,15 +76,15 @@
             </div>
 
             <!-- SOBRE -->
-            <button class="envelope-button" onclick="goToSection('historia')">
+          <a href="#historia" class="envelope-button">
 
-                <div class="envelope">
-                    <span>♥</span>
-                </div>
+    <div class="envelope">
+        <span>♥</span>
+    </div>
 
-                <p>Haz click en el sobre ♡</p>
+    <p>Haz click en el sobre ♡</p>
 
-            </button>
+</a>
 
         </div>
 
@@ -92,7 +92,7 @@
 
 
     <!-- 2. NUESTRA HISTORIA -->
-    <section id="historia" class="page-section history">
+    <section id="cartita" class="page-section history">
 
         <div class="section-content">
 
@@ -243,19 +243,7 @@
 
                 </div>
 
-                <!-- DOMO PEQUEÑO -->
-                <div class="little-domo">
-
-                    <div class="little-eyes">
-                        <span></span>
-                        <span></span>
-                    </div>
-
-                    <div class="little-mouth"></div>
-
-                </div>
-
-            </div>
+      
 
             <div class="speech-bubble">
                 ¿te gusta?<br>
@@ -338,9 +326,9 @@
 
     </div>
 
-    <audio id="music" loop>
-        <source src="HOME.mp3" type="audio/mpeg">
-    </audio>
+   <audio id="music" preload="auto" loop>
+    <source src="./HOME.mp3" type="audio/mpeg">
+</audio>
 
 
     <!-- JAVASCRIPT -->
@@ -359,24 +347,33 @@
         // BOTÓN DE MÚSICA
         const music = document.getElementById("music");
 
-        function toggleMusic() {
+      async function toggleMusic() {
 
-            const button = document.getElementById("music-button");
+    const music = document.getElementById("music");
+    const button = document.getElementById("music-button");
 
-            if (music.paused) {
+    try {
 
-                music.play();
-                button.textContent = "Ⅱ";
+        if (music.paused) {
 
-            } else {
+            await music.play();
+            button.textContent = "Ⅱ";
 
-                music.pause();
-                button.textContent = "▶";
+        } else {
 
-            }
+            music.pause();
+            button.textContent = "▶";
 
         }
 
+    } catch (error) {
+
+        console.error("Error al reproducir la música:", error);
+        alert("No se pudo reproducir la canción. Revisa el archivo HOME.mp3.");
+
+    }
+
+}
 
         // SORPRESA
         function showLove() {
