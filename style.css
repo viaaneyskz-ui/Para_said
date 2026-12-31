@@ -1,0 +1,341 @@
+```css
+/* =================================
+   PARA SAID ♡
+   DISEÑO ROMÁNTICO VINTAGE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --vino: #310817;
+    --vino-claro: #52152e;
+    --rosa: #ff7da6;
+    --rosa-claro: #ffd0df;
+    --crema: #fff1e9;
+    --texto: #ffe5ed;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at top left, #5a1530, transparent 40%),
+        linear-gradient(145deg, #210510, #3a0b20, #210510);
+
+    color: var(--texto);
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ENCABEZADOS */
+
+h1, h2, h3 {
+    font-family: 'Pacifico', cursive;
+}
+
+h1 {
+    color: var(--rosa);
+    font-size: clamp(2.8rem, 8vw, 5rem);
+    text-shadow: 0 5px 20px #ff7da633;
+}
+
+h2 {
+    color: var(--rosa);
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* HEADER */
+
+header {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header p {
+    color: var(--rosa-claro);
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+/* CORAZÓN */
+
+.heart {
+    display: inline-block;
+    color: #ff426f;
+    animation: latido 1.2s infinite;
+}
+
+@keyframes latido {
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+/* BOTONES */
+
+button {
+    background: var(--rosa);
+    border: none;
+    padding: 14px 25px;
+    color: var(--vino);
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: .3s;
+}
+
+button:hover {
+    background: var(--rosa-claro);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #ff7da644;
+}
+
+/* TARJETAS */
+
+.card {
+    width: min(850px, 90%);
+    margin: 45px auto;
+    padding: 35px;
+    border: 1px solid #ff7da655;
+    border-radius: 22px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,.10),
+        rgba(255,255,255,.03)
+    );
+
+    box-shadow: 0 15px 40px #0004;
+    backdrop-filter: blur(10px);
+}
+
+.card p {
+    line-height: 1.9;
+    color: var(--rosa-claro);
+}
+
+/* GALERÍA */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 8px solid var(--crema);
+    border-bottom: 28px solid var(--crema);
+    border-radius: 5px;
+
+    box-shadow: 0 10px 25px #0005;
+
+    transition: .35s;
+}
+
+.gallery img:hover {
+    transform: scale(1.06) rotate(2deg);
+    box-shadow: 0 15px 30px #ff7da655;
+}
+
+/* DOMO-KUN */
+
+.domo-skater-original {
+    width: 220px;
+    margin: 45px auto;
+    animation: domoSalto 2s ease-in-out infinite;
+}
+
+@keyframes domoSalto {
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+.domo-original {
+    width: 170px;
+    height: 170px;
+    background: #754021;
+    border: 5px solid #251017;
+    border-radius: 30px;
+    margin: auto;
+    position: relative;
+}
+
+.domo-eyes {
+    display: flex;
+    justify-content: space-between;
+    padding: 45px 35px 0;
+}
+
+.domo-eyes span {
+    width: 18px;
+    height: 18px;
+    background: #160b0d;
+    border-radius: 50%;
+}
+
+/* BOCA DOMO */
+
+.domo-mouth {
+    position: absolute;
+    width: 115px;
+    height: 65px;
+    left: 22px;
+    bottom: 25px;
+    background: #a20d28;
+    border: 3px solid #251017;
+    overflow: hidden;
+}
+
+.domo-mouth span {
+    display: none;
+}
+
+.domo-mouth::before,
+.domo-mouth::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    width: calc(100% - 10px);
+    height: 17px;
+    background-repeat: repeat-x;
+    background-size: 24px 17px;
+}
+
+.domo-mouth::before {
+    top: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='17' viewBox='0 0 24 17'%3E%3Cpath d='M0 0H24L12 17Z' fill='%23fff4e9'/%3E%3C/svg%3E");
+}
+
+.domo-mouth::after {
+    bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='17' viewBox='0 0 24 17'%3E%3Cpath d='M12 0L24 17H0Z' fill='%23fff4e9'/%3E%3C/svg%3E");
+}
+
+/* PATINETA */
+
+.skate-domo {
+    width: 160px;
+    height: 14px;
+    background: #171016;
+    border: 2px solid var(--rosa);
+    border-radius: 20px;
+    margin: 12px auto;
+    position: relative;
+}
+
+.skate-wheel {
+    width: 15px;
+    height: 15px;
+    background: var(--rosa);
+    border-radius: 50%;
+    position: absolute;
+    bottom: -17px;
+    animation: girar .5s linear infinite;
+}
+
+.skate-wheel.left {
+    left: 20px;
+}
+
+.skate-wheel.right {
+    right: 20px;
+}
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* CORAZONES FLOTANTES */
+
+.heart-float {
+    position: fixed;
+    z-index: 100;
+    pointer-events: none;
+    color: var(--rosa);
+    font-size: 20px;
+    animation: flotar 4s linear forwards;
+}
+
+@keyframes flotar {
+    from {
+        bottom: 0;
+        opacity: 1;
+        transform: rotate(0);
+    }
+
+    to {
+        bottom: 100vh;
+        opacity: 0;
+        transform: rotate(30deg);
+    }
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--rosa-claro);
+    border-top: 1px solid #ff7da633;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    header {
+        min-height: 75vh;
+    }
+
+    .card {
+        padding: 25px 18px;
+        margin: 30px auto;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .gallery img {
+        height: 190px;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 250px;
+    }
+
+}
+```
